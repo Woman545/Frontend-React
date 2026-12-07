@@ -1,0 +1,87 @@
+{
+  "variantA": {
+    "companyName": "Шаг вперёд",
+    "catalogTitle": "Каталог товаров",
+    "users": [
+      { "id": 1, "login": "client1", "full_name": "Иванов Иван Иванович", "role_code": "client", "role_name": "Клиент" },
+      { "id": 2, "login": "manager1", "full_name": "Петров Пётр Петрович", "role_code": "manager", "role_name": "Менеджер" },
+      { "id": 3, "login": "admin1", "full_name": "Сидоров Сидор Сидорович", "role_code": "admin", "role_name": "Администратор" }
+    ],
+    "categories": [
+      { "id": 1, "name": "Кроссовки" },
+      { "id": 2, "name": "Ботинки" },
+      { "id": 3, "name": "Туфли" },
+      { "id": 4, "name": "Кеды" }
+    ],
+    "products": [
+      {
+        "id": 1, "manufacturer": "StepPro", "name": "AirRun", "category_id": 1,
+        "price": 5600, "image_name": "airrun.png",
+        "description": "Лёгкие беговые кроссовки с амортизирующей подошвой.",
+        "composition": "Текстиль, полиуретан",
+        "variants": [
+          { "id": 101, "size": "40", "quantity": 3 },
+          { "id": 102, "size": "41", "quantity": 4 },
+          { "id": 103, "size": "42", "quantity": 2 },
+          { "id": 104, "size": "43", "quantity": 0 }
+        ]
+      },
+      {
+        "id": 2, "manufacturer": "Nordic", "name": "Track", "category_id": 2,
+        "price": 7900, "image_name": "track.png",
+        "description": "Зимние ботинки с натуральным мехом.",
+        "composition": "Натуральная кожа, мех",
+        "variants": [
+          { "id": 201, "size": "41", "quantity": 2 },
+          { "id": 202, "size": "42", "quantity": 1 }
+        ]
+      },
+      {
+        "id": 3, "manufacturer": "Classic", "name": "Derby Leather", "category_id": 3,
+        "price": 6000, "image_name": "",
+        "description": "Классические туфли derby для делового стиля.",
+        "composition": "Натуральная кожа",
+        "variants": [
+          { "id": 301, "size": "42", "quantity": 3 },
+          { "id": 302, "size": "43", "quantity": 2 }
+        ]
+      },
+      {
+        "id": 4, "manufacturer": "StepPro", "name": "StreetLow", "category_id": 4,
+        "price": 4300, "image_name": "streetlow.png",
+        "description": "Низкие кеды для города.",
+        "composition": "Текстиль, резина",
+        "variants": [
+          { "id": 401, "size": "39", "quantity": 5 },
+          { "id": 402, "size": "40", "quantity": 6 }
+        ]
+      },
+      {
+        "id": 5, "manufacturer": "Nordic", "name": "TrailMax", "category_id": 2,
+        "price": 9800, "image_name": "trailmax.png",
+        "description": "Трекинговые ботинки с мембраной.",
+        "composition": "Замша, мембрана",
+        "variants": [
+          { "id": 501, "size": "43", "quantity": 4 },
+          { "id": 502, "size": "44", "quantity": 1 }
+        ]
+      }
+    ],
+    "orders": [
+      {
+        "id": 1, "user_id": 1, "client_full_name": "Иванов Иван Иванович",
+        "order_date": "2026-11-20",
+        "items": [
+          { "id": 1001, "variant_id": 202, "product_id": 2, "product_name": "Track", "manufacturer_name": "Nordic", "size": "42", "quantity": 1, "unit_price": 7900 }
+        ]
+      },
+      {
+        "id": 2, "user_id": 1, "client_full_name": "Иванов Иван Иванович",
+        "order_date": "2026-09-05",
+        "items": [
+          { "id": 1002, "variant_id": 102, "product_id": 1, "product_name": "AirRun", "manufacturer_name": "StepPro", "size": "41", "quantity": 2, "unit_price": 5600 }
+        ]
+      }
+    ]
+  }
+}
